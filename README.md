@@ -13,7 +13,7 @@ The weekly mess menu for students at BITS Pilani, an initiative by SSMS.
 
 ## Built with
 
-Next.js 13 (App Router), React 18, TypeScript, Tailwind CSS, NextUI and Framer Motion.
+Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, NextUI and Framer Motion.
 
 ## Run it locally
 
